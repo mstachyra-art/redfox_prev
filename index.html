@@ -1,0 +1,464 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.4">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">export default function RedFoxWebsiteVisualPack() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const pageLabel = (title: string, subtitle: string) =&gt; (</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div className="mb-4 flex items-center justify-between"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div className="text-xs uppercase tracking-[0.24em] text-[#8a7269]"&gt;Restomod-inspired direction&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2 className="mt-1 text-3xl font-bold tracking-tight text-[#1f1715]"&gt;{title}&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p className="mt-2 max-w-3xl text-sm leading-7 text-[#6f5b54]"&gt;{subtitle}&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div className="rounded-full border border-[#d7c9bc] bg-[#fffaf5] px-4 py-2 text-xs uppercase tracking-[0.2em] text-[#8a7269]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>Premium editorial layout</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>const siteHeader = (active: string) =&gt; (</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div className="mb-4 rounded-full border border-[#d7c9bc] bg-[#fffaf5]/80 px-4 py-2 text-center text-xs tracking-[0.22em] text-[#8a7269] uppercase"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>Classic Defender Rebuilds • Built in Poland • New Foundations • Practical Coachbuilding</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;header className="mb-6 flex items-center justify-between rounded-[28px] border border-[#d7c9bc] bg-[#fffaf5] px-6 py-4 shadow-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="text-lg font-bold tracking-tight text-[#1f1715]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span className="text-[#b55239]"&gt;RED&lt;/span&gt;FOX</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="text-xs uppercase tracking-[0.25em] text-[#8a7269]"&gt;Defender Project&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;nav className="hidden gap-6 text-sm md:flex"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>{['Home', 'About', 'Build Process', 'Styles', 'Projects', 'FAQ', 'Contact'].map((item) =&gt; (</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span key={item} className={item === active ? 'font-semibold text-[#b55239]' : 'text-[#8a7269]'}&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>{item}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>))}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button className="rounded-full bg-[#b55239] px-5 py-3 text-sm font-medium text-[#fff7f2]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Start your project</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>const block = (title: string, text: string, dark = false) =&gt; (</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div className={`rounded-[28px] border border-[#d7c9bc] p-6 shadow-sm ${dark ? 'bg-[#2a1615] text-[#fff7f2]' : 'bg-[#fffaf5]'}`}&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div className={`text-xs uppercase tracking-[0.22em] ${dark ? 'text-[#c9b2a6]' : 'text-[#8a7269]'}`}&gt;Section&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h3 className="mt-3 text-2xl font-bold"&gt;{title}&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p className={`mt-4 text-sm leading-7 ${dark ? 'text-[#c9b2a6]' : 'text-[#6f5b54]'}`}&gt;{text}&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>const imageCard = (title: string, subtitle: string, dark = false) =&gt; (</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div className={`rounded-[30px] border border-[#d7c9bc] p-5 shadow-sm ${dark ? 'bg-[#2a1615] text-[#fff7f2]' : 'bg-[#fffaf5]'}`}&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div className={`h-48 rounded-[24px] border border-dashed ${dark ? 'border-[#d56a4a]/30 bg-[#d56a4a]/10' : 'border-[#d7c9bc] bg-[#f1e6dd]'}`} /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h3 className="mt-4 text-xl font-bold"&gt;{title}&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p className={`mt-2 text-sm leading-7 ${dark ? 'text-[#c9b2a6]' : 'text-[#6f5b54]'}`}&gt;{subtitle}&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>return (</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div className="min-h-screen bg-[#f6f1eb] text-[#1f1715]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div className="mx-auto max-w-7xl px-6 py-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div className="mb-8 rounded-[32px] border border-[#d7c9bc] bg-[#fffaf5] p-6 shadow-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h1 className="text-3xl font-bold tracking-tight"&gt;RedFox Defender Project — refined page pack&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p className="mt-3 max-w-4xl text-sm leading-7 text-[#6f5b54]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>This version is intentionally more premium and more aligned with the best restomod websites: stronger hero sections, more editorial spacing,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>project-led selling, clearer build philosophy, fewer boxy UI elements and more room for photography to carry the brand.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>{/* HOME */}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section className="mb-16 rounded-[42px] border border-[#d7c9bc] p-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>{pageLabel('Homepage', 'Home should feel closer to a premium automotive editorial landing page: strong statement, strong image, clear path into projects and process.')}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>{siteHeader('Home')}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="grid gap-6 lg:grid-cols-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[40px] border border-[#d7c9bc] bg-[#fffaf5] p-10 shadow-sm lg:col-span-7"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="mb-4 inline-flex rounded-full border border-[#d7c9bc] px-3 py-1 text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;Classic Defender, rebuilt properly&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;h1 className="max-w-3xl text-5xl font-bold leading-[1.02] md:text-7xl"&gt;Built from better foundations.&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;p className="mt-6 max-w-xl text-lg leading-8 text-[#6f5b54]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>New chassis. New body. Rebuilt mechanical base. A classic Land Rover Defender shaped around real use, long-term ownership and honest craftsmanship.</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="mt-8 flex flex-wrap gap-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button className="rounded-full bg-[#b55239] px-6 py-3 text-sm font-medium text-[#fff7f2]"&gt;Start your project&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button className="rounded-full border border-[#d7c9bc] px-6 py-3 text-sm font-medium text-[#1f1715]"&gt;View projects&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="mt-12 grid gap-4 md:grid-cols-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{['New chassis','New body','Rebuilt base'].map((item, idx)=&gt;&lt;div key={item} className="rounded-[24px] bg-[#f1e6dd] p-5"&gt;&lt;div className="text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;0{idx+1}&lt;/div&gt;&lt;div className="mt-2 font-semibold"&gt;{item}&lt;/div&gt;&lt;/div&gt;)}</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[40px] border border-[#d7c9bc] bg-gradient-to-br from-[#5c241f] via-[#3b1a18] to-[#170c0c] p-6 text-[#fff7f2] shadow-sm lg:col-span-5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="flex h-full min-h-[520px] flex-col justify-between rounded-[30px] border border-[#d56a4a]/20 bg-[#d56a4a]/10 p-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;div className="text-xs uppercase tracking-[0.22em] text-[#c9b2a6]"&gt;Signature image&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;div className="mt-4 h-[320px] rounded-[26px] border border-dashed border-[#d56a4a]/30 bg-[#d56a4a]/10" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;div className="mt-5 text-xl font-bold"&gt;Hero photography carries the first impression&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;p className="mt-2 text-sm leading-7 text-[#c9b2a6]"&gt;A full-size Defender image, workshop close-up, or one cinematic angle of the vehicle should dominate this area.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="grid grid-cols-2 gap-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;div className="rounded-[22px] bg-[#d56a4a]/10 p-4"&gt;&lt;div className="text-xs uppercase tracking-[0.22em] text-[#c9b2a6]"&gt;Built in&lt;/div&gt;&lt;div className="mt-2 text-xl font-semibold"&gt;Poland&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;div className="rounded-[22px] bg-[#d56a4a]/10 p-4"&gt;&lt;div className="text-xs uppercase tracking-[0.22em] text-[#c9b2a6]"&gt;Focus&lt;/div&gt;&lt;div className="mt-2 text-xl font-semibold"&gt;Classic Defender&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="mt-6 grid gap-6 lg:grid-cols-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[34px] border border-[#d7c9bc] bg-[#2a1615] p-6 text-[#fff7f2] shadow-sm lg:col-span-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="text-xs uppercase tracking-[0.22em] text-[#c9b2a6]"&gt;Manifesto&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;h2 className="mt-3 text-3xl font-bold"&gt;Not patched. Rebuilt.&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;p className="mt-4 text-sm leading-7 text-[#c9b2a6]"&gt;Short philosophy block. This is where the brand clearly states why its approach is different from endless traditional restoration.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[34px] border border-[#d7c9bc] bg-[#fffaf5] p-6 shadow-sm lg:col-span-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="flex items-end justify-between gap-4"&gt;&lt;div&gt;&lt;div className="text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;How it works&lt;/div&gt;&lt;h2 className="mt-2 text-3xl font-bold"&gt;A process you can understand in one glance.&lt;/h2&gt;&lt;/div&gt;&lt;div className="text-sm text-[#8a7269]"&gt;Clear, not technical overload&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="mt-6 grid gap-4 md:grid-cols-5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{['Chassis','Body','Mechanical','Refinement','Final build'].map((item, idx)=&gt;&lt;div key={item} className={`rounded-[24px] p-5 ${idx===0?'bg-[#3b1a18] text-[#fff7f2]':'bg-[#f1e6dd]'}`}&gt;&lt;div className={`text-xs uppercase tracking-[0.22em] ${idx===0?'text-[#c9b2a6]':'text-[#8a7269]'}`}&gt;0{idx+1}&lt;/div&gt;&lt;div className="mt-3 font-semibold"&gt;{item}&lt;/div&gt;&lt;/div&gt;)}</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="mt-6 rounded-[36px] border border-[#d7c9bc] bg-[#fffaf5] p-6 shadow-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="flex items-end justify-between gap-4"&gt;&lt;div&gt;&lt;div className="text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;Styles&lt;/div&gt;&lt;h2 className="mt-2 text-3xl font-bold"&gt;Three ways to interpret the same icon.&lt;/h2&gt;&lt;/div&gt;&lt;div className="text-sm text-[#8a7269]"&gt;Urban / Overland / Heritage&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="mt-6 grid gap-4 md:grid-cols-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>{imageCard('Urban','Cleaner, sharper, more road-oriented.')} {imageCard('Overland','Built for expedition use and terrain.','true' as any)} {imageCard('Heritage','Closer to the original Defender spirit.')}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="mt-6 grid gap-6 lg:grid-cols-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[34px] border border-[#d7c9bc] bg-[#2a1615] p-6 text-[#fff7f2] shadow-sm lg:col-span-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="flex items-end justify-between gap-4"&gt;&lt;div&gt;&lt;div className="text-xs uppercase tracking-[0.22em] text-[#c9b2a6]"&gt;Selected builds&lt;/div&gt;&lt;h2 className="mt-2 text-3xl font-bold"&gt;Projects should do most of the convincing.&lt;/h2&gt;&lt;/div&gt;&lt;div className="text-sm text-[#c9b2a6]"&gt;Visual-first grid&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="mt-6 grid gap-4 md:grid-cols-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{[1,2,3].map((i)=&gt;&lt;div key={i} className="rounded-[26px] bg-[#d56a4a]/10 p-4"&gt;&lt;div className="h-52 rounded-[22px] border border-dashed border-[#d56a4a]/30 bg-[#d56a4a]/10" /&gt;&lt;div className="mt-4 text-xl font-bold"&gt;Project {i}&lt;/div&gt;&lt;div className="mt-1 text-sm text-[#c9b2a6]"&gt;Defender 90 / 110 • style&lt;/div&gt;&lt;/div&gt;)}</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[34px] border border-[#d7c9bc] bg-[#fffaf5] p-6 shadow-sm lg:col-span-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;Commission&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;h2 className="mt-2 text-3xl font-bold"&gt;Start with a conversation.&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;p className="mt-4 text-sm leading-7 text-[#6f5b54]"&gt;Like most premium restomod sites, the final action should feel like commissioning a project, not filling a generic lead form.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="mt-6 space-y-3"&gt;{['Your name','Email','Country','Project brief'].map((field)=&gt;&lt;div key={field} className="rounded-[20px] border border-[#d7c9bc] bg-[#f7efe8] px-4 py-4 text-sm text-[#8a7269]"&gt;{field}&lt;/div&gt;)}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;button className="mt-5 w-full rounded-full bg-[#b55239] px-5 py-3 text-sm font-medium text-[#fff7f2]"&gt;Talk about your Defender&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>{/* ABOUT */}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section className="mb-16 rounded-[42px] border border-[#d7c9bc] p-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>{pageLabel('About', 'About should feel more like a brand essay with photography and strong positioning, not a long wall of biography.')}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>{siteHeader('About')}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="grid gap-6 lg:grid-cols-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[40px] border border-[#d7c9bc] bg-[#fffaf5] p-10 shadow-sm lg:col-span-7"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="mb-4 inline-flex rounded-full border border-[#d7c9bc] px-3 py-1 text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;About RedFox&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;h1 className="max-w-3xl text-5xl font-bold leading-[1.02] md:text-7xl"&gt;A practical answer to how Defenders should be rebuilt.&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;p className="mt-6 max-w-2xl text-lg leading-8 text-[#6f5b54]"&gt;This page should combine philosophy, credibility and point of view. Less corporate history, more conviction.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;p className="mt-4 max-w-2xl text-base leading-8 text-[#6f5b54]"&gt;Why RedFox exists. What problem it solves. Why the team chooses new foundations over compromise. Why the project is closer to coachbuilding than random restoration.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[40px] border border-[#d7c9bc] bg-gradient-to-br from-[#5c241f] via-[#3b1a18] to-[#170c0c] p-6 text-[#fff7f2] shadow-sm lg:col-span-5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="h-full min-h-[500px] rounded-[30px] border border-[#d56a4a]/20 bg-[#d56a4a]/10 p-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="text-xs uppercase tracking-[0.22em] text-[#c9b2a6]"&gt;Founder / workshop / craftsmanship&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="mt-4 h-[320px] rounded-[24px] border border-dashed border-[#d56a4a]/30 bg-[#d56a4a]/10" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h3 className="mt-5 text-2xl font-bold"&gt;One strong image is more convincing than five weak blocks.&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p className="mt-2 text-sm leading-7 text-[#c9b2a6]"&gt;This area should carry people, place and craft — not generic stock-like workshop imagery.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="mt-6 grid gap-6 lg:grid-cols-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{block('Better foundations','A clearer explanation of why new chassis and new body matter more than romanticising old problems.', true)}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{block('Modern usability','Defender character kept intact, but refined for confidence, comfort and real ownership.')}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{block('Built around people','Projects shaped around the owner and intended use, not around one fixed specification.')}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="mt-6 grid gap-6 lg:grid-cols-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[34px] border border-[#d7c9bc] bg-[#fffaf5] p-8 shadow-sm lg:col-span-5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;Our story&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;h2 className="mt-2 text-4xl font-bold"&gt;Why this project exists.&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[34px] border border-[#d7c9bc] bg-[#fffaf5] p-8 shadow-sm lg:col-span-7"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="space-y-4 text-base leading-8 text-[#6f5b54]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p&gt;Use this area for a brand essay: Defender as an icon, the problem with tired donor cars, and why RedFox chose to simplify the difficult part of the rebuild.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p&gt;This page should feel calm, confident and opinionated — closer to a premium manufacturer narrative than a typical workshop bio.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>{/* BUILD PROCESS */}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section className="mb-16 rounded-[42px] border border-[#d7c9bc] p-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>{pageLabel('Build Process', 'The process page should look almost like a product page: visual sequence, calm explanations, and only the most useful details.')}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>{siteHeader('Build Process')}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="grid gap-6 lg:grid-cols-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[40px] border border-[#d7c9bc] bg-[#fffaf5] p-10 shadow-sm lg:col-span-7"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="mb-4 inline-flex rounded-full border border-[#d7c9bc] px-3 py-1 text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;Build Process&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;h1 className="max-w-3xl text-5xl font-bold leading-[1.02] md:text-7xl"&gt;Five stages. One clear logic.&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;p className="mt-6 max-w-2xl text-lg leading-8 text-[#6f5b54]"&gt;This page should reassure the client that RedFox has a repeatable method and that the build is not a collection of random workshop tasks.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[40px] border border-[#d7c9bc] bg-[#2a1615] p-6 text-[#fff7f2] shadow-sm lg:col-span-5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="h-full min-h-[500px] rounded-[30px] border border-[#d56a4a]/20 bg-[#d56a4a]/10 p-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="text-xs uppercase tracking-[0.22em] text-[#c9b2a6]"&gt;Process image&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="mt-4 h-[320px] rounded-[24px] border border-dashed border-[#d56a4a]/30 bg-[#d56a4a]/10" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="mt-5 text-2xl font-bold"&gt;Chassis, body, fitment, assembly.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p className="mt-2 text-sm leading-7 text-[#c9b2a6]"&gt;One image or short gallery sequence can communicate process faster than long explanation.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="mt-6 rounded-[36px] border border-[#d7c9bc] bg-[#fffaf5] p-6 shadow-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="flex items-end justify-between gap-4"&gt;&lt;div&gt;&lt;div className="text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;Sequence&lt;/div&gt;&lt;h2 className="mt-2 text-3xl font-bold"&gt;The build in one line.&lt;/h2&gt;&lt;/div&gt;&lt;div className="text-sm text-[#8a7269]"&gt;Visual-first process&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="mt-6 grid gap-4 md:grid-cols-5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>{['01 Chassis','02 Body','03 Mechanical','04 Refinement','05 Final spec'].map((item, idx)=&gt;&lt;div key={item} className={`rounded-[26px] p-5 ${idx===0?'bg-[#3b1a18] text-[#fff7f2]':'bg-[#f1e6dd]'}`}&gt;&lt;div className={`text-xs uppercase tracking-[0.22em] ${idx===0?'text-[#c9b2a6]':'text-[#8a7269]'}`}&gt;Stage&lt;/div&gt;&lt;div className="mt-3 text-lg font-bold"&gt;{item}&lt;/div&gt;&lt;p className={`mt-3 text-sm leading-7 ${idx===0?'text-[#c9b2a6]':'text-[#6f5b54]'}`}&gt;Short explanation of the step and why it matters.&lt;/p&gt;&lt;/div&gt;)}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="mt-6 grid gap-6 lg:grid-cols-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{imageCard('Refinement','Brakes, insulation, usability and everyday confidence.')}<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[30px] border border-[#d7c9bc] bg-[#2a1615] p-6 text-[#fff7f2] shadow-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="text-xs uppercase tracking-[0.22em] text-[#c9b2a6]"&gt;Final direction&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;h3 className="mt-3 text-3xl font-bold"&gt;The process ends in a chosen character.&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;p className="mt-4 text-sm leading-7 text-[#c9b2a6]"&gt;From here the user naturally moves into Styles. The site should feel like one continuous story.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="mt-6 grid gap-3 md:grid-cols-3"&gt;{['Urban','Overland','Heritage'].map((item)=&gt;&lt;div key={item} className="rounded-[20px] bg-[#d56a4a]/10 p-4 text-center font-medium"&gt;{item}&lt;/div&gt;)}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>{/* STYLES */}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section className="mb-16 rounded-[42px] border border-[#d7c9bc] p-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>{pageLabel('Styles', 'Styles should behave like premium sub-collections: each one distinct, visual and emotionally legible in seconds.')}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>{siteHeader('Styles')}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="grid gap-6 lg:grid-cols-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[40px] border border-[#d7c9bc] bg-[#fffaf5] p-10 shadow-sm lg:col-span-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="mb-4 inline-flex rounded-full border border-[#d7c9bc] px-3 py-1 text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;Styles&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;h1 className="max-w-3xl text-5xl font-bold leading-[1.02] md:text-7xl"&gt;Three distinct build directions.&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;p className="mt-6 max-w-xl text-lg leading-8 text-[#6f5b54]"&gt;Less a parts list, more a visual and emotional decision: how the Defender should feel, look and be used.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[40px] border border-[#d7c9bc] bg-gradient-to-br from-[#5c241f] via-[#3b1a18] to-[#170c0c] p-6 text-[#fff7f2] shadow-sm lg:col-span-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="h-full min-h-[480px] rounded-[30px] border border-[#d56a4a]/20 bg-[#d56a4a]/10 p-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="text-xs uppercase tracking-[0.22em] text-[#c9b2a6]"&gt;Moodboard / montage&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="mt-4 grid h-[320px] grid-cols-3 gap-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;div className="rounded-[22px] border border-dashed border-[#d56a4a]/30 bg-[#d56a4a]/10" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;div className="rounded-[22px] border border-dashed border-[#d56a4a]/30 bg-[#d56a4a]/10" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;div className="rounded-[22px] border border-dashed border-[#d56a4a]/30 bg-[#d56a4a]/10" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p className="mt-4 text-sm leading-7 text-[#c9b2a6]"&gt;This area should show the three directions side by side in one visual rhythm.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="mt-6 grid gap-6 md:grid-cols-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{imageCard('Urban','Sharper details, cleaner lines, more contemporary road presence.')}<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[30px] border border-[#d7c9bc] bg-[#2a1615] p-5 text-[#fff7f2] shadow-sm"&gt;&lt;div className="h-48 rounded-[24px] border border-dashed border-[#d56a4a]/30 bg-[#d56a4a]/10" /&gt;&lt;h3 className="mt-4 text-xl font-bold"&gt;Overland&lt;/h3&gt;&lt;p className="mt-2 text-sm leading-7 text-[#c9b2a6]"&gt;Expedition-first, more functional, more terrain-oriented.&lt;/p&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{imageCard('Heritage','Closest to the original silhouette and traditional cues.')}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="mt-6 grid gap-6 lg:grid-cols-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[34px] border border-[#d7c9bc] bg-[#fffaf5] p-6 shadow-sm lg:col-span-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;Which one fits?&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;h2 className="mt-2 text-3xl font-bold"&gt;Help the client choose fast.&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;p className="mt-4 text-sm leading-7 text-[#6f5b54]"&gt;A small guide based on road use, expedition intent and classic preference will make this page more useful than decorative.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[34px] border border-[#d7c9bc] bg-[#fffaf5] p-6 shadow-sm lg:col-span-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;Quick comparison&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="mt-5 grid gap-4 md:grid-cols-3"&gt;{['Road / city','Travel / off-road','Classic / timeless'].map((item)=&gt;&lt;div key={item} className="rounded-[24px] bg-[#f1e6dd] p-5"&gt;&lt;h3 className="text-lg font-bold"&gt;{item}&lt;/h3&gt;&lt;p className="mt-3 text-sm leading-7 text-[#6f5b54]"&gt;Short recommendation framework.&lt;/p&gt;&lt;/div&gt;)}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>{/* PROJECTS */}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section className="mb-16 rounded-[42px] border border-[#d7c9bc] p-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>{pageLabel('Projects', 'Projects should be the strongest proof page in the whole site: less talking, more seeing, filtering and clicking deeper.')}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>{siteHeader('Projects')}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="grid gap-6 lg:grid-cols-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[40px] border border-[#d7c9bc] bg-[#fffaf5] p-10 shadow-sm lg:col-span-5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="mb-4 inline-flex rounded-full border border-[#d7c9bc] px-3 py-1 text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;Projects&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;h1 className="max-w-3xl text-5xl font-bold leading-[1.02] md:text-7xl"&gt;Real builds. Real credibility.&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;p className="mt-6 max-w-xl text-lg leading-8 text-[#6f5b54]"&gt;Think gallery first, words second. The user should be able to scan many projects quickly and then open the ones that fit their taste.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[40px] border border-[#d7c9bc] bg-[#2a1615] p-6 text-[#fff7f2] shadow-sm lg:col-span-7"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="h-full min-h-[480px] rounded-[30px] border border-[#d56a4a]/20 bg-[#d56a4a]/10 p-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="text-xs uppercase tracking-[0.22em] text-[#c9b2a6]"&gt;Featured build&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="mt-4 h-[320px] rounded-[24px] border border-dashed border-[#d56a4a]/30 bg-[#d56a4a]/10" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h3 className="mt-5 text-2xl font-bold"&gt;One lead project can anchor the whole page.&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p className="mt-2 text-sm leading-7 text-[#c9b2a6]"&gt;A flagship Defender can frame the rest of the gallery and set the quality tone immediately.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="mt-6 rounded-[36px] border border-[#d7c9bc] bg-[#fffaf5] p-6 shadow-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="flex items-end justify-between gap-4"&gt;&lt;div&gt;&lt;div className="text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;Browse builds&lt;/div&gt;&lt;h2 className="mt-2 text-3xl font-bold"&gt;Project grid with filters.&lt;/h2&gt;&lt;/div&gt;&lt;div className="text-sm text-[#8a7269]"&gt;90 / 110 / Urban / Overland / Heritage&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="mt-6 grid gap-4 md:grid-cols-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>{[1,2,3,4,5,6].map((i)=&gt;&lt;div key={i} className="rounded-[28px] border border-[#d7c9bc] bg-[#f1e6dd] p-4"&gt;&lt;div className="h-52 rounded-[22px] border border-dashed border-[#d7c9bc] bg-[#fffaf5]" /&gt;&lt;div className="mt-4 text-xl font-bold"&gt;Project {i}&lt;/div&gt;&lt;div className="mt-1 text-sm text-[#8a7269]"&gt;Defender 90 / 110 • style&lt;/div&gt;&lt;p className="mt-3 text-sm leading-7 text-[#6f5b54]"&gt;Short project line. Enough to tempt a click, not overload the grid.&lt;/p&gt;&lt;/div&gt;)}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>{/* FAQ */}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section className="mb-16 rounded-[42px] border border-[#d7c9bc] p-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>{pageLabel('FAQ', 'FAQ should be quiet, useful and premium — more like a concierge page than a dump of expandable questions.')}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>{siteHeader('FAQ')}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="grid gap-6 lg:grid-cols-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[40px] border border-[#d7c9bc] bg-[#fffaf5] p-10 shadow-sm lg:col-span-5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="mb-4 inline-flex rounded-full border border-[#d7c9bc] px-3 py-1 text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;FAQ&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;h1 className="max-w-3xl text-5xl font-bold leading-[1.02] md:text-7xl"&gt;Useful answers before first contact.&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;p className="mt-6 max-w-xl text-lg leading-8 text-[#6f5b54]"&gt;The client should leave this page clearer, not more confused. Fewer questions, better chosen.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[40px] border border-[#d7c9bc] bg-[#2a1615] p-6 text-[#fff7f2] shadow-sm lg:col-span-7"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="h-full min-h-[480px] rounded-[30px] border border-[#d56a4a]/20 bg-[#d56a4a]/10 p-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="text-xs uppercase tracking-[0.22em] text-[#c9b2a6]"&gt;Quiet support visual&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="mt-4 h-[320px] rounded-[24px] border border-dashed border-[#d56a4a]/30 bg-[#d56a4a]/10" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p className="mt-4 text-sm leading-7 text-[#c9b2a6]"&gt;A restrained image keeps the page premium without fighting the content.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="mt-6 grid gap-6 lg:grid-cols-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[34px] border border-[#d7c9bc] bg-[#fffaf5] p-6 shadow-sm lg:col-span-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;Questions&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="mt-4 space-y-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{['What is included in a RedFox build?','Do you rebuild my own Defender or provide a complete vehicle?','What is the difference between Urban, Overland and Heritage?','Can you build Defender 90 and 110?','How does the project start?'].map((q, i)=&gt;&lt;div key={q} className={`rounded-[24px] border p-5 ${i===0?'border-[#3b1a18] bg-[#3b1a18] text-[#fff7f2]':'border-[#d7c9bc] bg-[#f7efe8]'}`}&gt;&lt;div className="flex items-center justify-between gap-4"&gt;&lt;div className="font-semibold"&gt;{q}&lt;/div&gt;&lt;div className="text-sm"&gt;+&lt;/div&gt;&lt;/div&gt;{i===0 &amp;&amp; &lt;p className="mt-4 text-sm leading-7 text-[#c9b2a6]"&gt;Show one open answer as an example and keep the rest closed for clarity.&lt;/p&gt;}&lt;/div&gt;)}</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[34px] border border-[#d7c9bc] bg-[#fffaf5] p-6 shadow-sm lg:col-span-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;Still unsure?&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;h2 className="mt-2 text-3xl font-bold"&gt;Move into a conversation.&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;p className="mt-4 text-sm leading-7 text-[#6f5b54]"&gt;Keep a simple side path into contact, so the page supports conversion instead of trapping the user in reading mode.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;button className="mt-6 rounded-full bg-[#b55239] px-5 py-3 text-sm font-medium text-[#fff7f2]"&gt;Ask about your Defender&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>{/* CONTACT */}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section className="mb-16 rounded-[42px] border border-[#d7c9bc] p-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>{pageLabel('Contact', 'Contact should feel like commissioning a project with a specialist, not submitting a generic website inquiry.')}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>{siteHeader('Contact')}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="grid gap-6 lg:grid-cols-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[40px] border border-[#d7c9bc] bg-[#fffaf5] p-10 shadow-sm lg:col-span-5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="mb-4 inline-flex rounded-full border border-[#d7c9bc] px-3 py-1 text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;Contact&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;h1 className="max-w-3xl text-5xl font-bold leading-[1.02] md:text-7xl"&gt;Start with your vision.&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;p className="mt-6 max-w-xl text-lg leading-8 text-[#6f5b54]"&gt;The page should make it easy to start a serious discussion: what the client wants, how the car will be used, and which direction fits.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="mt-8 grid gap-3 sm:grid-cols-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="rounded-[22px] bg-[#f1e6dd] p-4"&gt;&lt;div className="text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;Email&lt;/div&gt;&lt;div className="mt-2 font-semibold"&gt;hello@redfox...&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="rounded-[22px] bg-[#f1e6dd] p-4"&gt;&lt;div className="text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;Location&lt;/div&gt;&lt;div className="mt-2 font-semibold"&gt;Poland&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[40px] border border-[#d7c9bc] bg-[#2a1615] p-6 text-[#fff7f2] shadow-sm lg:col-span-7"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="rounded-[30px] border border-[#d56a4a]/20 bg-[#d56a4a]/10 p-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="text-xs uppercase tracking-[0.22em] text-[#c9b2a6]"&gt;Project inquiry&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="mt-5 grid gap-3 md:grid-cols-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>{['Name','Email','Country','Model','Preferred direction','Project outline'].map((field)=&gt;&lt;div key={field} className={`rounded-[20px] border border-[#d56a4a]/20 bg-[#d56a4a]/10 px-4 py-4 text-sm text-[#c9b2a6] ${field==='Project outline'?'md:col-span-2':''}`}&gt;{field}&lt;/div&gt;)}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button className="mt-5 rounded-full bg-[#b55239] px-6 py-3 text-sm font-medium text-[#fff7f2]"&gt;Talk about your Defender&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>{/* PACK ONE */}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;section className="mb-16 rounded-[42px] border border-[#d7c9bc] p-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>{pageLabel('Pack One – Body', 'This page should feel like a premium product page inside the RedFox world: clear, controlled and practical. It explains what Pack One is, what it includes and why it simplifies the most difficult part of a Defender rebuild.')}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>{siteHeader('Contact')}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="grid gap-6 lg:grid-cols-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[40px] border border-[#d7c9bc] bg-[#fffaf5] p-10 shadow-sm lg:col-span-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="mb-4 inline-flex rounded-full border border-[#d7c9bc] px-3 py-1 text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;Pack One&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;h1 className="max-w-3xl text-5xl font-bold leading-[1.02] md:text-7xl"&gt;The body and chassis foundation, prepared properly.&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;p className="mt-6 max-w-xl text-lg leading-8 text-[#6f5b54]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>Pack One is the RedFox approach to simplifying the hardest, most time-consuming and most unpredictable part of a classic Defender rebuild.</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;p className="mt-4 max-w-2xl text-base leading-8 text-[#6f5b54]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>Instead of starting with corrosion, poor fitment and endless bodywork repair, the project starts from a new structural base prepared with the right process and quality control.</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="mt-8 flex flex-wrap gap-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button className="rounded-full bg-[#b55239] px-6 py-3 text-sm font-medium text-[#fff7f2]"&gt;Ask about Pack One&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button className="rounded-full border border-[#d7c9bc] px-6 py-3 text-sm font-medium text-[#1f1715]"&gt;See full build process&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[40px] border border-[#d7c9bc] bg-[#2a1615] p-6 text-[#fff7f2] shadow-sm lg:col-span-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="h-full min-h-[500px] rounded-[30px] border border-[#d56a4a]/20 bg-[#d56a4a]/10 p-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="text-xs uppercase tracking-[0.22em] text-[#c9b2a6]"&gt;Product visual&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="mt-4 h-[320px] rounded-[24px] border border-dashed border-[#d56a4a]/30 bg-[#d56a4a]/10" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h3 className="mt-5 text-2xl font-bold"&gt;Body-on-chassis hero visual&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p className="mt-2 text-sm leading-7 text-[#c9b2a6]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>This area should show Pack One as a product: body mounted on a new chassis, clean workshop presentation, close-up of fitment or a controlled studio-style angle.</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="mt-6 grid gap-6 lg:grid-cols-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{block('What it solves','Pack One removes the most frustrating phase of a Defender rebuild: weak body structure, corrosion, poor alignment and unpredictable bodywork costs.', true)}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{block('What it gives you','A proper starting point for a full project: new structure, prepared body and a cleaner, more controlled build path.')}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{block('Who it is for','Owners with tired donor vehicles, workshops that want a better base and clients who want to build a Defender properly from the start.')}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="mt-6 rounded-[36px] border border-[#d7c9bc] bg-[#fffaf5] p-6 shadow-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="flex items-end justify-between gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;What is included&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h2 className="mt-2 text-3xl font-bold"&gt;A clear foundation, not a vague promise.&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="text-sm text-[#8a7269]"&gt;Product page logic&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="mt-6 grid gap-4 md:grid-cols-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="rounded-[24px] bg-[#f1e6dd] p-5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;01&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="mt-3 text-lg font-bold"&gt;New chassis&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p className="mt-3 text-sm leading-7 text-[#6f5b54]"&gt;The structural starting point for geometry, strength and durability.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="rounded-[24px] bg-[#f1e6dd] p-5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;02&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="mt-3 text-lg font-bold"&gt;New body&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p className="mt-3 text-sm leading-7 text-[#6f5b54]"&gt;A new body prepared as the core of the future build.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="rounded-[24px] bg-[#f1e6dd] p-5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;03&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="mt-3 text-lg font-bold"&gt;Preparation &amp; fitment&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p className="mt-3 text-sm leading-7 text-[#6f5b54]"&gt;Hand-fitting, alignment and controlled preparation before final build-out.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="rounded-[24px] bg-[#3b1a18] p-5 text-[#fff7f2]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="text-xs uppercase tracking-[0.22em] text-[#c9b2a6]"&gt;04&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="mt-3 text-lg font-bold"&gt;Base for the full project&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p className="mt-3 text-sm leading-7 text-[#c9b2a6]"&gt;Pack One is the beginning of a better rebuild, not the end of the story.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="mt-6 grid gap-6 lg:grid-cols-12"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[34px] border border-[#d7c9bc] bg-[#fffaf5] p-8 shadow-sm lg:col-span-5"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="text-xs uppercase tracking-[0.22em] text-[#8a7269]"&gt;Why it matters&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;h2 className="mt-2 text-4xl font-bold"&gt;Most rebuild problems begin before the rebuild really begins.&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[34px] border border-[#d7c9bc] bg-[#fffaf5] p-8 shadow-sm lg:col-span-7"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="space-y-4 text-base leading-8 text-[#6f5b54]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>Many Defender projects lose time and money before any real progress is made — because the starting point is already compromised.</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>Pack One changes that logic. It gives the build a cleaner beginning, with less uncertainty around body condition, fitment and structural integrity.</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>The value of the product is not only in the parts themselves, but in the time, predictability and quality it protects.</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="mt-6 grid gap-6 lg:grid-cols-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{imageCard('Who buys Pack One?','Clients rebuilding tired Defenders, workshops wanting a stronger starting point, and owners planning a long-term project.')}<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="rounded-[30px] border border-[#d7c9bc] bg-[#2a1615] p-6 text-[#fff7f2] shadow-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="text-xs uppercase tracking-[0.22em] text-[#c9b2a6]"&gt;Next step&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;h3 className="mt-3 text-3xl font-bold"&gt;Start with the base. Build the rest properly.&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;p className="mt-4 text-sm leading-7 text-[#c9b2a6]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>This section should guide the user either into a conversation about Pack One specifically, or into a broader RedFox build discussion.</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="mt-6 space-y-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{['Ask about Pack One availability','Talk about your Defender project','See how Pack One fits into a full build'].map((item)=&gt;&lt;div key={item} className="rounded-[20px] bg-[#d56a4a]/10 p-4 text-sm"&gt;{item}&lt;/div&gt;)}</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;button className="mt-5 rounded-full bg-[#b55239] px-6 py-3 text-sm font-medium text-[#fff7f2]"&gt;Contact RedFox&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>);</p>
+<p class="p1">}</p>
+</body>
+</html>
